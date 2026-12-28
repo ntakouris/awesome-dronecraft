@@ -306,6 +306,7 @@ __At this point, you might wonder: This is only for four rotors. Don't worry, th
 - Simulators:
 - [ ] [Gazebo](http://gazebosim.org/)
 - [ ] [Airsim](https://microsoft.github.io/AirSim/)
+- [ ] [Kestrel Autonomy](https://github.com/Darthh/kestrel-autonomy)
 
 - Middleware:
 - [ ] [Robot Operating System](https://www.ros.org/)
