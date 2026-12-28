@@ -458,6 +458,7 @@ You're never really done. But still, good job :).
 - **Wings**
 - **VTOL**
 - **Underwater**
+    - [ ] [Calculators for vehicles on a fiber tether](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools). Open source (MIT, Node.js or browser): fiber length, tether drag and pull, battery range, transceiver choice and link faults for underwater and ground robots.
 
 ## More Advanced Topics
 
