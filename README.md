@@ -333,6 +333,7 @@ __At this point, you might wonder: This is only for four rotors. Don't worry, th
 - [ ] [Intel Aero RTF](https://click.intel.com/intel-aero-ready-to-fly-drone-2812.html)
 - [ ] [QAV 250 RTF](https://www.getfpv.com/qav250-mini-fpv-quadcopter-rtf-carbon-fiber-edition.html)
 - [ ] [Intel Realsense](https://www.intel.com/content/www/us/en/architecture-and-technology/realsense-overview.html)
+- [ ] [NomyParts](https://www.nomyparts.com/) - Directory of drone components (flight controllers, motors, GNSS, sensors) with sourced specifications in SI units and side-by-side comparisons.
 
 ## The Flight Controller
 
